@@ -1,0 +1,112 @@
+[
+  [
+    "Programming",
+    [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "Shell",
+      "HTML/CSS"
+    ]
+  ],
+  [
+    "AI & Machine Learning",
+    [
+      "Scikit-learn",
+      "XGBoost",
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Feature engineering"
+    ]
+  ],
+  [
+    "Deep Learning & Vision",
+    [
+      "TensorFlow",
+      "PyTorch",
+      "CNN",
+      "LSTM",
+      "YOLOv8",
+      "OpenCV",
+      "MobileNetV2",
+      "EfficientNetB0"
+    ]
+  ],
+  [
+    "Generative AI & NLP",
+    [
+      "LLMs",
+      "LangChain",
+      "RAG",
+      "Hugging Face",
+      "ChromaDB",
+      "Prompt Engineering",
+      "CrewAI",
+      "n8n"
+    ]
+  ],
+  [
+    "Data & Analytics",
+    [
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Power BI",
+      "Tableau",
+      "Excel",
+      "EDA"
+    ]
+  ],
+  [
+    "MLOps & Infrastructure",
+    [
+      "MLflow",
+      "DVC",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Grafana",
+      "Prometheus",
+      "Linux",
+      "AWS",
+      "GCP"
+    ]
+  ],
+  [
+    "Backend & Applications",
+    [
+      "Flask",
+      "FastAPI",
+      "Django",
+      "REST API",
+      "Streamlit",
+      "Gradio",
+      "Firebase"
+    ]
+  ],
+  [
+    "Enterprise SAP",
+    [
+      "S/4HANA Cloud",
+      "Analytics Cloud",
+      "Signavio",
+      "Fiori",
+      "Business Data Cloud",
+      "BTP"
+    ]
+  ],
+  [
+    "Engineering Tools",
+    [
+      "Git",
+      "GitHub",
+      "JupyterHub",
+      "NBGrader",
+      "WeBWorK",
+      "VS Code",
+      "Google Colab",
+      "Figma"
+    ]
+  ]
+]

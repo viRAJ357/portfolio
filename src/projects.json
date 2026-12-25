@@ -1,0 +1,234 @@
+[
+  {
+    "title": "Voyage Analytics — Flight Price Prediction",
+    "category": "ml",
+    "tools": "MLOps · Flask · Gradio",
+    "description": "271,000+ records, regression model comparison, R² approximately 0.88–0.90, API and Hugging Face deployment.",
+    "metric": "271K+ samples · R² 0.88–0.90",
+    "featured": true,
+    "repo": "https://github.com/viRAJ357/TRAVEL_CAPSTONE_LABMENTIX_MAJORPROJECT"
+  },
+  {
+    "title": "Aerial Classification — Bird vs. Drone",
+    "category": "cv",
+    "tools": "CNN · MobileNetV2 · YOLOv8",
+    "description": "Image classification achieving approximately 94% precision; compared multiple architectures.",
+    "repo": "https://github.com/viRAJ357/AERIALOBJECTDETECTION",
+    "metric": "~94% precision",
+    "featured": true
+  },
+  {
+    "title": "Brain MRI Tumor Detection",
+    "category": "cv",
+    "tools": "TensorFlow · CNN · Streamlit",
+    "description": "MRI classification with resume-reported 92% accuracy and an interactive prediction app.",
+    "metric": "92% accuracy",
+    "featured": true
+  },
+  {
+    "title": "AI Crop Monitoring",
+    "category": "cv",
+    "tools": "Geospatial ML · TensorFlow · PyTorch",
+    "description": "Satellite, sensor and weather data for crop and field-level monitoring.",
+    "repo": "https://github.com/viRAJ357/GEOSPATIALCROPMONITORING",
+    "featured": true
+  },
+  {
+    "title": "Ocean Trash Detection",
+    "category": "cv",
+    "tools": "CNN · YOLO · Computer Vision",
+    "description": "Detect and localize floating waste in coastal and ocean imagery.",
+    "featured": true
+  },
+  {
+    "title": "Stock Market Prediction",
+    "category": "ml",
+    "tools": "LSTM · Time Series",
+    "description": "Yahoo Finance dataset; reported 13% RMSE improvement through model tuning.",
+    "repo": "https://github.com/viRAJ357/STOCK_ANLYSIS-AI",
+    "metric": "13% RMSE reduction",
+    "featured": true
+  },
+  {
+    "title": "DeepCSAT",
+    "category": "ml",
+    "tools": "ANN · Customer Analytics",
+    "description": "Customer satisfaction prediction using 20+ support-interaction features.",
+    "metric": "20+ input features",
+    "featured": true
+  },
+  {
+    "title": "Agentic AI Document Review System",
+    "category": "genai",
+    "tools": "RAG · LangChain · ChromaDB",
+    "description": "Multi-agent retrieval and synthesis pipeline for document and research-paper review.",
+    "repo": "https://github.com/viRAJ357/Agentic-AI-Document-Review-System",
+    "featured": true
+  },
+  {
+    "title": "Generative AI Tutor & Adaptive Learning",
+    "category": "genai",
+    "tools": "FastAPI · RAG · Gemini",
+    "description": "AI tutoring experience with retrieval and personalized learning support.",
+    "repo": "https://github.com/viRAJ357/ADAPTIVE-LEARNING-PLATFORM",
+    "featured": false
+  },
+  {
+    "title": "InterviewAI",
+    "category": "genai",
+    "tools": "Next.js · Gemini",
+    "description": "Full-stack AI mock interview platform with evaluation workflows.",
+    "featured": false,
+    "repo": "https://github.com/viRAJ357/AI-PLATFORMLMS"
+  },
+  {
+    "title": "Agentic AI Travel Planning Assistant",
+    "category": "genai",
+    "tools": "LangChain · ReAct",
+    "description": "Agent-powered itinerary planning and interactive assistance.",
+    "repo": "https://github.com/viRAJ357/AIPLANNER",
+    "featured": false
+  },
+  {
+    "title": "Zomato Review Analysis",
+    "category": "analytics",
+    "tools": "EDA · NLP · Clustering",
+    "description": "Restaurant review sentiment analysis and profiling.",
+    "repo": "https://github.com/viRAJ357/LABMENTIX-PROJECT-ZOMATO-RESTURANT-ANALYSIS",
+    "featured": false
+  },
+  {
+    "title": "Shopper Spectrum",
+    "category": "analytics",
+    "tools": "RFM · K-Means",
+    "description": "Customer segmentation and product recommendations.",
+    "repo": "https://github.com/viRAJ357/Shopper--Spectrum--project",
+    "featured": false
+  },
+  {
+    "title": "Tourism Experience Modeling",
+    "category": "analytics",
+    "tools": "Geospatial Analytics · ML",
+    "description": "Visitor experience metrics and geographical pattern analysis.",
+    "repo": "https://github.com/viRAJ357/Tourism-Experience-",
+    "featured": false
+  },
+  {
+    "title": "PhonePe Transaction Insights",
+    "category": "analytics",
+    "tools": "Python · Business Analytics",
+    "description": "Transaction exploration and visualization.",
+    "repo": "https://github.com/viRAJ357/Phonepay",
+    "featured": false
+  },
+  {
+    "title": "Tesla Stock Price Prediction",
+    "category": "ml",
+    "tools": "Time Series · ML",
+    "description": "Exploratory stock price forecasting.",
+    "repo": "https://github.com/viRAJ357/TESLAPRICEPREDICTIONPROJECT",
+    "featured": false
+  },
+  {
+    "title": "Heart Disease Prediction",
+    "category": "ml",
+    "tools": "Random Forest · SVM · XGBoost",
+    "description": "Comparative classification models and ROC-AUC evaluation.",
+    "featured": false
+  },
+  {
+    "title": "PayGuard AI",
+    "category": "systems",
+    "tools": "Fintech · Risk Scoring",
+    "description": "Full-stack risk scoring and fraud monitoring project.",
+    "featured": false
+  },
+  {
+    "title": "Attendance Management System",
+    "category": "systems",
+    "tools": "Flask · SQLite",
+    "description": "Authenticated attendance and leave management workflows.",
+    "featured": false
+  },
+  {
+    "title": "AERO Robotics",
+    "category": "systems",
+    "tools": "ROS 2 · Gazebo",
+    "description": "Robotics simulation and autonomous system exploration.",
+    "repo": "https://github.com/viRAJ357/AERO",
+    "featured": false
+  },
+  {
+    "title": "Kepler Exoplanet Transit Detection",
+    "category": "systems",
+    "tools": "Astronomical Data · ML",
+    "description": "Exoplanet transit detection research using light curves.",
+    "repo": "https://github.com/viRAJ357/space-project",
+    "featured": false
+  },
+  {
+    "title": "AI Face Recognition",
+    "category": "cv",
+    "tools": "PCA · ANN",
+    "description": "Face recognition system based on classical feature extraction and neural networks.",
+    "repo": "https://github.com/viRAJ357/AI-FACERECOGNIZATION-",
+    "featured": false
+  },
+  {
+    "title": "CUTM Chatbot",
+    "category": "genai",
+    "tools": "Chatbot · NLP",
+    "description": "Conversational assistant for university-related queries.",
+    "repo": "https://github.com/viRAJ357/cutm-chat-bot",
+    "featured": false
+  },
+  {
+    "title": "Financial Analysis Using Tableau",
+    "category": "analytics",
+    "tools": "Tableau · BI",
+    "description": "Financial data dashboards and analytical visualization.",
+    "repo": "https://github.com/viRAJ357/Financial--Analysis-Using-Tableau",
+    "featured": false
+  },
+  {
+    "title": "MachoBeast 2.0",
+    "category": "systems",
+    "tools": "JavaScript · Full-stack",
+    "description": "E-commerce application development iteration.",
+    "repo": "https://github.com/viRAJ357/machobeast2.0",
+    "featured": false
+  },
+  {
+    "title": "Revenue AI Tracker",
+    "category": "analytics",
+    "tools": "Python · Analytics",
+    "description": "Revenue trend tracking and anomaly analysis.",
+    "repo": "https://github.com/viRAJ357/Revenue-AI-Tracker",
+    "featured": false
+  },
+  {
+    "title": "AI Revenue Recovery",
+    "category": "ml",
+    "tools": "Python · ML · Safety rules",
+    "description": "Payment recovery workflow with operator-controlled decisions.",
+    "repo": "https://github.com/viRAJ357/AI-Revenue-Recovery",
+    "featured": false
+  },
+  {
+    "title": "LISA AI",
+    "category": "genai",
+    "tools": "Python · Automation",
+    "description": "Interactive AI-assisted system-control exploration.",
+    "repo": "https://github.com/viRAJ357/LISA-AI-FULL-CONTROL-GOD-MODE-",
+    "featured": false
+  },
+  {
+    "title": "Autonomous Portfolio",
+    "category": "systems",
+    "tools": "TypeScript · Interactive UI",
+    "description": "Interactive portfolio and AI application showcase, listed on GitHub and hosted on Hugging Face Spaces.",
+    "repo": "https://github.com/viRAJ357/AUTONOMOUSPORTFOLIO",
+    "demo": "https://huggingface.co/spaces/viraj-421/AUTONOMOUSPORTFOLIO",
+    "featured": false
+  }
+]
