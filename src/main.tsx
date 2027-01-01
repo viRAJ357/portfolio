@@ -27,10 +27,10 @@ function AlternateCharacter({onError}:{onError:()=>void}){
  const layer=useRef<HTMLDivElement>(null),image=useRef<HTMLImageElement>(null);
  useEffect(()=>{
   const node=layer.current,img=image.current;if(!node||!img)return;
-  let x=0,y=0,tx=0,ty=0,z=1,tz=1,lift=0,tl=0,raf=0,prev=0;
+  let x=0,y=0,tx=0,ty=0,z=1,tz=1,lift=0,tl=0,raf=0,prev=0,lastInput=-10000;
   const clamp=(v:number,a:number,b:number)=>Math.max(a,Math.min(b,v));
-  const pointer=(e:PointerEvent)=>{tx=clamp(e.clientX/innerWidth-.5,-.5,.5);ty=clamp(e.clientY/innerHeight-.5,-.5,.5)};
-  const reset=()=>{tx=0;ty=0};
+  const pointer=(e:PointerEvent)=>{tx=clamp((e.clientX/innerWidth-.5)/.8,-.5,.5);ty=clamp(e.clientY/innerHeight-.5,-.5,.5);lastInput=performance.now()};
+  const reset=()=>{tx=0;ty=0;lastInput=performance.now()};
   const onScroll=()=>{
    const stops:[string,number,number][]=[['home',1,0],['about',1.12,-12],['experience',1.08,-7],['projects',.94,8],['skills',1.02,0],['research',1.12,-10],['credentials',.98,4],['services',.95,7],['contact',1.09,-8]];
    const pts=stops.map(([id,scale,offset])=>({p:Math.max(0,(document.getElementById(id)?.getBoundingClientRect().top||0)+scrollY-innerHeight*.28),scale,offset}));
@@ -39,10 +39,14 @@ function AlternateCharacter({onError}:{onError:()=>void}){
    tz=a.scale+(b.scale-a.scale)*ease;tl=a.offset+(b.offset-a.offset)*ease;
   };
   const paint=(time:number)=>{raf=requestAnimationFrame(paint);const dt=Math.min(.05,(time-prev)/1000);prev=time;const e=1-Math.exp(-8*dt),soft=1-Math.exp(-5*dt);
-   x+=(tx-x)*e;y+=(ty-y)*e;z+=(tz-z)*soft;lift+=(tl-lift)*soft;
+   const idle=clamp((time-lastInput-700)/1300,0,1);
+   const aimX=clamp(tx+idle*.055*Math.sin(time*.0012),-.5,.5),aimY=clamp(ty+idle*.025*Math.sin(time*.0015),-.5,.5);
+   x+=(aimX-x)*e;y+=(aimY-y)*e;z+=(tz-z)*soft;lift+=(tl-lift)*soft;
    const a=innerWidth<760 ? .4 : 1;
-   node.style.transform='perspective(1100px) translate3d('+(x*24*a)+'px,'+((lift+y*14)*a)+'px,0) rotateX('+(-y*7*a)+'deg) rotateY('+(x*15*a)+'deg) scale('+(1+(z-1)*a)+')';
-   img.style.filter='url(#alternate-chrome-palette) hue-rotate('+(x*15)+'deg) brightness('+(1.02+Math.max(0,-y)*.12+.025*Math.sin(time*.002))+') drop-shadow(0 0 '+(8+Math.abs(x)*7)+'px #6255daa0)';
+   // A single animated image cannot show unseen viewpoints; perspective and foreshortening provide a responsive 2.5D approximation.
+   node.style.transform='perspective(1050px) translate3d('+(x*62*a)+'px,'+((lift+y*30)*a)+'px,0) rotateX('+(-y*19*a)+'deg) rotateY('+(x*56*a)+'deg) rotateZ('+(x*2.4*a)+'deg) scale('+(1+(z-1)*a)+')';
+   img.style.transform='scaleX('+(1-Math.abs(x)*.06*a)+')';
+   img.style.filter='url(#alternate-chrome-palette) hue-rotate('+(x*20)+'deg) brightness('+(1.02+Math.max(0,-y)*.15+.025*Math.sin(time*.002))+') drop-shadow(0 0 '+(8+Math.abs(x)*7)+'px #6255daa0)';
   };
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);window.addEventListener('pointermove',pointer,{passive:true});window.addEventListener('blur',reset);document.addEventListener('pointerleave',reset);raf=requestAnimationFrame(paint);
   return()=>{cancelAnimationFrame(raf);window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',onScroll);window.removeEventListener('pointermove',pointer);window.removeEventListener('blur',reset);document.removeEventListener('pointerleave',reset)};
