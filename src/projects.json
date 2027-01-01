@@ -1,5 +1,35 @@
 [
   {
+    "title": "AQUAWATER — AquaSense Research",
+    "category": "systems",
+    "tools": "Python · MobileNetV2 · Sensor Fusion · JavaScript",
+    "description": "Underwater fish recognition research with 4,413 screened paired image/sensor records, group-held-out evaluation, real-dataset drag-and-drop test lab and CSV/JSON exports. Cached-feature classifier: 79.50% historical held-out accuracy; external validation pending.",
+    "metric": "4,413 verified records · 5 species",
+    "repo": "https://github.com/viRAJ357/AQUAWATER",
+    "demo": "https://aquawater-pi.vercel.app/#upload",
+    "featured": true
+  },
+  {
+    "title": "PrimeBid — Smart Engineering",
+    "category": "systems",
+    "tools": "React · Node.js · Express · MongoDB",
+    "description": "Team-maintained MERN auction prototype with role-based access, bid validation, automated closing, commission verification and analytics; enhanced from the credited upstream project. Commercial production validation remains pending.",
+    "metric": "Full-stack prototype",
+    "repo": "https://github.com/viRAJ357/SMART-ENGINEERING-PROJECT",
+    "demo": "https://smart-engineering421.vercel.app/",
+    "featured": true
+  },
+  {
+    "title": "Stock Analysis AI & Predictor Bots",
+    "category": "ml",
+    "tools": "Python · ML · React · Technical Indicators",
+    "description": "Stock analytics and short-horizon forecasting prototype with SMA/RSI indicators, web dashboard and bot integrations. Repository reports 200,000+ training datapoints; predictions are not financial advice.",
+    "repo": "https://github.com/viRAJ357/STOCK_ANLYSIS-AI",
+    "metric": "200K+ reported data points",
+    "featured": true,
+    "demo": "https://stock-analysis-ai-nu.vercel.app/"
+  },
+  {
     "title": "Voyage Analytics — Flight Price Prediction",
     "category": "ml",
     "tools": "MLOps · Flask · Gradio",
@@ -38,15 +68,6 @@
     "category": "cv",
     "tools": "CNN · YOLO · Computer Vision",
     "description": "Detect and localize floating waste in coastal and ocean imagery.",
-    "featured": true
-  },
-  {
-    "title": "Stock Market Prediction",
-    "category": "ml",
-    "tools": "LSTM · Time Series",
-    "description": "Yahoo Finance dataset; reported 13% RMSE improvement through model tuning.",
-    "repo": "https://github.com/viRAJ357/STOCK_ANLYSIS-AI",
-    "metric": "13% RMSE reduction",
     "featured": true
   },
   {
